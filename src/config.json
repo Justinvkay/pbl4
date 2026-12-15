@@ -1,0 +1,10 @@
+{
+    "projector_resolution_px": [
+        1280,
+        800
+    ],
+    "lens_distance_cm": 100,
+    "single_projection_width_cm": 116,
+    "default_side": "left",
+    "gamma": 2.2
+}
